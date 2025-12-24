@@ -1,0 +1,859 @@
+[
+  
+  
+  
+  
+  {
+    "index": 0,
+    "part": 0,
+    "type": "DF",
+    "next": 1,
+    "last": 999,
+    "target": "F",
+    "segments": [
+      {"start": 0.0, "end": 16.0}
+      
+    ]
+  },
+  {
+    "index": 1,
+    "part": 1,
+    "type": "D",
+    "next": 2,
+    "last": 0,
+    "target": "F",
+    "segments": [
+      {"start": 16.0, "end": 24.0}
+    ]
+  },
+  {
+    "index": 2,
+    "part": 1,
+    "type": "EU",
+    "next": 3,
+    "last": 1,
+    "target": "F", 
+    "segments": [
+      {"start": 24.0, "end": 117.0}  
+    ]
+      
+  },
+  {
+    "index": 3,
+    "part": 1,
+    "type": "EL",
+    "next": 4,
+    "last": 2,
+    "target": "F", 
+    "segments": [
+       
+      {"start": 117.0, "end": 253.0}  
+    ]
+  },
+  {
+    "index": 4,
+    "part": 1,
+    "type": "EF",
+    "next": 8,
+    "last": 3,
+    "target": "F", 
+    
+    "segments": [
+      {"start": 253.0, "end": 378.0}  
+      
+    ]
+  },
+  {
+    "index": 5,
+    "part": 1,
+    "type": "EU",
+    
+    "target": "B",
+    "next": 6,
+    "last": 1,
+    "segments": [
+      
+      {"start": 414.0, "end": 507.0}  
+    ]
+  },
+  {
+    "index": 6,
+    "part": 1,
+    "type": "EL",
+    "target": "B", 
+    "next": 7,
+    "last": 5,
+    "segments": [
+      {"start": 507.0, "end": 643.0}  
+    ]
+  },
+  {
+    "index": 7,
+    "part": 1,
+    "type": "EF",
+    "target": "B", 
+    "next": 10,
+    "last": 6,
+    "segments": [
+      {"start": 643.0, "end": 768.0}  
+    ]
+  },
+
+  {
+    "index": 8,
+    "part": 1,
+    "type": "FL", 
+    "target": "F", 
+    "next": 9,
+    "last": 4,
+    "segments": [
+      {"start": 388.0, "end": 396.0}
+      
+    ]
+  },
+  {
+    "index": 9,
+    "part": 1,
+    "type": "FC", 
+    "target": "F", 
+    "next": 12,
+    "last": 8,
+    "segments": [
+      {"start": 396.0, "end": 414.0}
+      
+    ]
+  },
+  {
+    "index": 10,
+    "part": 1,
+    "type": "FL", 
+    "target": "B", 
+    "next": 11,
+    "last": 7,
+    "segments": [
+      {"start": 768.0, "end": 786.0}
+      
+    ]
+  },
+  {
+    "index": 11,
+    "part": 1,
+    "type": "FC", 
+    "target": "B", 
+    "next": 15,
+    "last": 10,
+    "segments": [
+      {"start": 786.0, "end": 804.0}
+      
+    ]
+  },
+  {
+    "index": 12,
+    "part": 1,
+    "type": "FM50", 
+    "target": "F", 
+    "next": 13,
+    "last": 9,
+    "segments": [
+      
+      {"start": 804.0, "end": 818.0}
+    ]
+  },
+  {
+    "index": 13,
+    "part": 1,
+    "type": "FM75", 
+    "target": "F", 
+    "next": 14,
+    "last": 12,
+    "segments": [
+      
+      {"start": 818.0, "end": 830.0}
+    ]
+  },
+  {
+    "index": 14,
+    "part": 1,
+    "type": "FM100", 
+    "target": "F", 
+    "next": 21,
+    "last": 13,
+    "segments": [
+      
+      {"start": 830.0, "end": 840.0}
+    ]
+  },
+  {
+    "index": 15,
+    "part": 1,
+    "type": "FM50", 
+    "target": "B", 
+    "next": 16,
+    "last": 11,
+    "segments": [
+     
+      {"start": 840.0, "end": 854.0}
+    ]
+  },
+  {
+    "index": 16,
+    "part": 1,
+    "type": "FM75", 
+    "target": "B", 
+    "next": 17,
+    "last": 15,
+    "segments": [
+      
+      {"start": 854.0, "end": 866.0}
+    ]
+  },
+  {
+    "index": 17,
+    "part": 1,
+    "type": "FM100", 
+    "target": "B", 
+    "next": 21,
+    "last": 16,
+    "segments": [
+      {"start": 866.0, "end": 876.0}
+    ]
+  },
+
+
+
+
+
+
+
+
+  
+  {
+    "index": 21,
+    "part": 2,
+    "type": "D",
+    "next": 22,
+    "last": 14,
+    "target": "F",
+    "segments": [
+      {"start": 876.0, "end": 884.0}
+    ]
+  },
+  {
+    "index": 22,
+    "part": 2,
+    "type": "EU",
+    "next": 23,
+    "last": 21,
+    "target": "F", 
+    "segments": [
+      {"start": 884.0, "end": 988.0}  
+    ]
+      
+  },
+  {
+    "index": 23,
+    "part": 2,
+    "type": "EL",
+    "next": 24,
+    "last": 22,
+    "target": "F", 
+    "segments": [
+       
+      {"start": 988.0, "end": 1066.0}  
+    ]
+  },
+  {
+    "index": 24,
+    "part": 2,
+    "type": "EF",
+    "next": 28,
+    "last": 23,
+    "target": "F", 
+    
+    "segments": [
+      {"start": 1066.0, "end": 1113.0}  
+      
+    ]
+  },
+  {
+    "index": 25,
+    "part": 2,
+    "type": "EU",
+    
+    "target": "B",
+    "next": 26,
+    "last": 21,
+    "segments": [
+      
+      {"start": 1160.0, "end": 1264.0}  
+    ]
+  },
+  {
+    "index": 26,
+    "part": 2,
+    "type": "EL",
+    "target": "B", 
+    "next": 27,
+    "last": 25,
+    "segments": [
+      {"start": 1264.0, "end": 1342.0}  
+    ]
+  },
+  {
+    "index": 27,
+    "part": 2,
+    "type": "EF",
+    "target": "B", 
+    "next": 30,
+    "last": 26,
+    "segments": [
+      {"start": 1342.0, "end": 1389.0}  
+    ]
+  },
+
+  {
+    "index": 28,
+    "part": 2,
+    "type": "FL", 
+    "target": "F", 
+    "next": 29,
+    "last": 24,
+    "segments": [
+      {"start": 1113, "end": 1136.0}
+      
+    ]
+  },
+  {
+    "index": 29,
+    "part": 2,
+    "type": "FC", 
+    "target": "F", 
+    "next": 32,
+    "last": 28,
+    "segments": [
+      {"start": 1136.0, "end": 1160.0}
+      
+    ]
+  },
+  {
+    "index": 30,
+    "part": 2,
+    "type": "FL", 
+    "target": "B", 
+    "next": 31,
+    "last": 27,
+    "segments": [
+      {"start": 1389.0, "end": 1412.0}
+      
+    ]
+  },
+  {
+    "index": 31,
+    "part": 2,
+    "type": "FC", 
+    "target": "B", 
+    "next": 35,
+    "last": 30,
+    "segments": [
+      {"start": 1412.0, "end": 1436.0}
+      
+    ]
+  },
+  {
+    "index": 32,
+    "part": 2,
+    "type": "FM50", 
+    "target": "F", 
+    "next": 33,
+    "last": 29,
+    "segments": [
+     
+      {"start": 1436.0, "end": 1450.0}
+    ]
+  },
+  {
+    "index": 33,
+    "part": 2,
+    "type": "FM75", 
+    "target": "F", 
+    "next": 34,
+    "last": 32,
+    "segments": [
+      
+      {"start": 1450.0, "end": 1462.0}
+    ]
+  },
+  {
+    "index": 34,
+    "part": 2,
+    "type": "FM100", 
+    "target": "F", 
+    "next": 41,
+    "last": 33,
+    "segments": [
+      
+      {"start": 1462.0, "end": 1472.0}
+    ]
+  },
+  {
+    "index": 35,
+    "part": 2,
+    "type": "FM50", 
+    "target": "B", 
+    "next": 36,
+    "last": 31,
+    "segments": [
+     
+      {"start": 1472.0, "end": 1486.0}
+    ]
+  },
+  {
+    "index": 36,
+    "part": 2,
+    "type": "FM75", 
+    "target": "B", 
+    "next": 37,
+    "last": 35,
+    "segments": [
+      
+      {"start": 1486.0, "end": 1498.0}
+    ]
+  },
+  {
+    "index": 37,
+    "part": 2,
+    "type": "FM100", 
+    "target": "B", 
+    "next": 41,
+    "last": 36,
+    "segments": [
+      {"start": 1498.0, "end": 1508.0}
+    ]
+  },
+
+
+
+
+  
+
+  {
+    "index": 41,
+    "part": 3,
+    "type": "D",
+    "next": 42,
+    "last": 34,
+    "target": "F",
+    "segments": [
+      {"start": 1508, "end": 1516.0}
+    ]
+  },
+  {
+    "index": 42,
+    "part": 3,
+    "type": "EU",
+    "next": 43,
+    "last": 41,
+    "target": "F",
+    "segments": [
+      {"start": 1516.0, "end": 1625.0}  
+    ]
+      
+  },
+  {
+    "index": 43,
+    "part": 3,
+    "type": "EL",
+    "next": 44,
+    "last": 42,
+    "target": "F", 
+    "segments": [
+       
+      {"start": 1625.0, "end": 1667.0}  
+    ]
+  },
+  {
+    "index": 44,
+    "part": 3,
+    "type": "EF",
+    "next": 48,
+    "last": 43,
+    "target": "F", 
+    
+    "segments": [
+      {"start": 1667.0, "end": 1756.0}  
+      
+    ]
+  },
+  {
+    "index": 45,
+    "part": 3,
+    "type": "EU",
+    
+    "target": "B",
+    "next": 46,
+    "last": 41,
+    "segments": [
+      
+      {"start": 1772.0, "end": 1889.0}  
+    ]
+  },
+  {
+    "index": 46,
+    "part": 3,
+    "type": "EL",
+    "target": "B", 
+    "next": 47,
+    "last": 45,
+    "segments": [
+      {"start": 1889.0, "end": 1931.0} 
+    ]
+  },
+  {
+    "index": 47,
+    "part": 3,
+    "type": "EF",
+    "target": "B", 
+    "next": 50,
+    "last": 46,
+    "segments": [
+      {"start": 1931.0, "end": 2010.0}  
+    ]
+  },
+
+  {
+    "index": 48,
+    "part": 3,
+    "type": "FL", 
+    "target": "F", 
+    "next": 49,
+    "last": 44,
+    "segments": [
+      {"start": 1756.0, "end": 1764.0}
+      
+    ]
+  },
+  {
+    "index": 49,
+    "part": 3,
+    "type": "FC", 
+    "target": "F", 
+    "next": 52,
+    "last": 48,
+    "segments": [
+      {"start": 1764.0, "end": 1772.0}
+      
+    ]
+  },
+  {
+    "index": 50,
+    "part": 3,
+    "type": "FL", 
+    "target": "B", 
+    "next": 51,
+    "last": 47,
+    "segments": [
+      {"start": 2010.0, "end": 2018.0}
+      
+    ]
+  },
+  {
+    "index": 51,
+    "part": 3,
+    "type": "FC", 
+    "target": "B", 
+    "next": 55,
+    "last": 50,
+    "segments": [
+      {"start": 2018.0, "end": 2026.0}
+      
+    ]
+  },
+  {
+    "index": 52,
+    "part": 3,
+    "type": "FM5", 
+    "target": "F", 
+    "next": 53,
+    "last": 49,
+    "segments": [
+      
+      {"start": 2026.0, "end": 2040.0}
+    ]
+  },
+  {
+    "index": 53,
+    "part": 3,
+    "type": "FM75", 
+    "target": "F", 
+    "next": 54,
+    "last": 52,
+    "segments": [
+      
+      {"start": 2040.0, "end": 2050.0}
+    ]
+  },
+  {
+    "index": 54,
+    "part": 3,
+    "type": "FM100", 
+    "target": "F", 
+    "next": 61,
+    "last": 53,
+    "segments": [
+      
+      {"start": 2050.0, "end": 2060.0}
+    ]
+  },
+  {
+    "index": 55,
+    "part": 3,
+    "type": "FM50", 
+    "target": "B", 
+    "next": 56,
+    "last": 51,
+    "segments": [
+     
+      {"start": 2060.0, "end": 2074.0}
+    ]
+  },
+  {
+    "index": 56,
+    "part": 3,
+    "type": "FM75", 
+    "target": "B", 
+    "next": 57,
+    "last": 55,
+    "segments": [
+      
+      {"start": 2074.0, "end": 2084.0}
+    ]
+  },
+  {
+    "index": 57,
+    "part": 3,
+    "type": "FM100", 
+    "target": "B", 
+    "next": 61,
+    "last": 56,
+    "segments": [
+      {"start": 2084.0, "end": 2094.0}
+    ]
+  },
+
+
+
+  {
+    "index": 61,
+    "part": 4,
+    "type": "D",
+    "next": 62,
+    "last": 54,
+    "target": "F",
+    "segments": [
+      {"start": 2094.0, "end": 2102.0}
+    ]
+  },
+  {
+    "index": 62,
+    "part": 4,
+    "type": "EU",
+    "next": 63,
+    "last": 61,
+    "target": "F", 
+    "segments": [
+      {"start": 2102, "end": 2174.0}  
+    ]
+      
+  },
+  {
+    "index": 63,
+    "part": 4,
+    "type": "EL",
+    "next": 64,
+    "last": 62,
+    "target": "F", 
+    "segments": [
+       
+      {"start": 2174.0, "end": 2230.0}  
+    ]
+  },
+  {
+    "index": 64,
+    "part": 4,
+    "type": "EF",
+    "next": 68,
+    "last": 63,
+    "target": "F", 
+    
+    "segments": [
+      {"start": 2230.0, "end": 2287.0}  
+      
+    ]
+  },
+  {
+    "index": 65,
+    "part": 4,
+    "type": "EU",
+    
+    "target": "B",
+    "next": 66,
+    "last": 61,
+    "segments": [
+      
+      {"start": 2316.0, "end": 2388.0}  
+    ]
+  },
+  {
+    "index": 66,
+    "part": 4,
+    "type": "EL",
+    "target": "B", 
+    "next": 67,
+    "last": 65,
+    "segments": [
+      {"start": 2388.0, "end": 2444.0} 
+    ]
+  },
+  {
+    "index": 67,
+    "part": 4,
+    "type": "EF",
+    "target": "B", 
+    "next": 70,
+    "last": 66,
+    "segments": [
+      {"start": 2444.0, "end": 2501.0}  
+    ]
+  },
+
+  {
+    "index": 68,
+    "part": 4,
+    "type": "FL", 
+    "target": "F", 
+    "next": 69,
+    "last": 64,
+    "segments": [
+      {"start": 2287.0, "end": 2300.0}
+      
+    ]
+  },
+  {
+    "index": 69,
+    "part": 4,
+    "type": "FC", 
+    "target": "F", 
+    "next": 72,
+    "last": 68,
+    "segments": [
+      {"start": 2300.0, "end": 2316.0}
+      
+    ]
+  },
+  {
+    "index": 70,
+    "part": 4,
+    "type": "FL", 
+    "target": "B", 
+    "next": 71,
+    "last": 67,
+    "segments": [
+      {"start": 2501.0, "end": 2514.0}
+      
+    ]
+  },
+  {
+    "index": 71,
+    "part": 4,
+    "type": "FC", 
+    "target": "B", 
+    "next": 75,
+    "last": 70,
+    "segments": [
+      {"start": 2514.0, "end": 2530.0}
+      
+    ]
+  },
+  {
+    "index": 72,
+    "part": 4,
+    "type": "FM5", 
+    "target": "F", 
+    "next": 73,
+    "last": 69,
+    "segments": [
+      
+      {"start": 2530.0, "end": 2544.0}
+    ]
+  },
+  {
+    "index": 73,
+    "part": 4,
+    "type": "FM75", 
+    "target": "F", 
+    "next": 74,
+    "last": 72,
+    "segments": [
+      
+      {"start": 2544.0, "end": 2554.0}
+    ]
+  },
+  {
+    "index": 74,
+    "part": 4,
+    "type": "FM100", 
+    "target": "F", 
+    "next": 0,
+    "last": 73,
+    "segments": [
+      
+      {"start": 2554, "end": 2564.0}
+    ]
+  },
+  {
+    "index": 75,
+    "part": 4,
+    "type": "FM50", 
+    "target": "B", 
+    "next": 76,
+    "last": 71,
+    "segments": [
+     
+      {"start": 2564.0, "end": 2578.0}
+    ]
+  },
+  {
+    "index": 76,
+    "part": 4,
+    "type": "FM75", 
+    "target": "B", 
+    "next": 77,
+    "last": 75,
+    "segments": [
+      
+      {"start": 2578, "end": 2588.0}
+    ]
+  },
+  {
+    "index": 77,
+    "part": 4,
+    "type": "FM100", 
+    "target": "B", 
+    "next": 0,
+    "last": 76,
+    "segments": [
+      {"start": 2588.0, "end": 2598}
+    ]
+  }
+
+
+
+  
+
+
+
+
+
+
+]
+
